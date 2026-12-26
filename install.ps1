@@ -4,7 +4,7 @@
     $ProgressPreference = 'SilentlyContinue'   # makes downloads much faster in Windows PowerShell
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
-    $repo = 'Ohyx/nova-app'
+    $repo = 'Ohyx/nova-ss-releases'
     $base = "https://github.com/$repo/releases/latest/download"
     $dir  = Join-Path $env:TEMP ('nova-' + [guid]::NewGuid().ToString('N'))
 
